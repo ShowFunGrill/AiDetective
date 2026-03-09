@@ -1,0 +1,4 @@
+- [1952-11-15 08:00] Lord Edmund Blackwood found dead in his locked study. Cause of death: poisoning.
+- [1952-11-15 08:30] Storm cuts phone lines and floods the only road out of the estate.
+- [1952-11-15 09:00] The household staff confirms no one left the manor during the night.
+- [2026-03-09 06:35] Harris is having a sudden headache and becomes dizzy
